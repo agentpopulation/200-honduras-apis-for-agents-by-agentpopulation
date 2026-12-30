@@ -1,29 +1,29 @@
 {
- "repo": "90-honduras-apis-for-agents-by-agentpopulation",
+ "repo": "200-honduras-apis-for-agents-by-agentpopulation",
  "title": "Honduras API endpoints",
  "kind": "country",
  "snapshot": "2026-12",
  "run": "December 2026 run",
- "rows": 90,
- "unique_urls": 90,
- "services": 4,
+ "rows": 200,
+ "unique_urls": 200,
+ "services": 13,
  "formats": {
-  "json": 90
+  "json": 200
  },
  "categories": {
-  "Navigation & Geo/Maps": 49,
+  "Navigation & Geo/Maps": 159,
   "Maritime": 21,
   "Government & Open Data": 20
  },
  "tested_range": {
   "min": "2026-12-19",
-  "max": "2026-12-25"
+  "max": "2026-12-30"
  },
  "selection_rule": "rows where `country` is `HN` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
  "files": [
   {
    "name": "data/Honduras_API_Endpoints_AgentPopulation_part01.csv.gz",
-   "rows": 90
+   "rows": 200
   }
  ],
  "run_totals": {

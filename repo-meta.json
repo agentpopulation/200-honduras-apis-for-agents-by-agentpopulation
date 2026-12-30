@@ -1,7 +1,7 @@
 {
- "name": "90-honduras-apis-for-agents-by-agentpopulation",
+ "name": "200-honduras-apis-for-agents-by-agentpopulation",
  "visibility": "public",
- "description": "Honduras: 90 public API endpoints for AI agents, no key needed. Each passed a data call in December 2026. CSV, CC BY 4.0. By agentpopulation.com",
+ "description": "Honduras: 200 public API endpoints for AI agents, no key needed. Each passed a data call in December 2026. CSV, CC BY 4.0. By agentpopulation.com",
  "homepage": "https://agentpopulation.com/apis",
  "topics": [
   "public-apis",
